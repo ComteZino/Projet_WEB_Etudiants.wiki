@@ -96,9 +96,15 @@ CREATE TABLE Compte(
 )ENGINE=InnoDB;
 
 ALTER TABLE Etudiant ADD CONSTRAINT FK_Etudiant_idEtud FOREIGN KEY (idEtud) REFERENCES Compte(idEtud);
+
 ALTER TABLE Etudiant ADD CONSTRAINT FK_Etudiant_idEtud_InfoEtudiant FOREIGN KEY (idEtud_InfoEtudiant) REFERENCES InfoEtudiant(idEtud);
+
 ALTER TABLE Etudiant ADD CONSTRAINT FK_Etudiant_idEtud_Passage FOREIGN KEY (idEtud_Passage) REFERENCES Passage(idEtud);
+
 ALTER TABLE InfoEtudiant ADD CONSTRAINT FK_InfoEtudiant_id FOREIGN KEY (id) REFERENCES Etudiant(id);
+
 ALTER TABLE PoursuiteEtudes ADD CONSTRAINT FK_PoursuiteEtudes_id FOREIGN KEY (id) REFERENCES Etudiant(id);
+
 ALTER TABLE ParcoursPro ADD CONSTRAINT FK_ParcoursPro_id FOREIGN KEY (id) REFERENCES Etudiant(id);
+
 ALTER TABLE Compte ADD CONSTRAINT FK_Compte_id FOREIGN KEY (id) REFERENCES Etudiant(id);
