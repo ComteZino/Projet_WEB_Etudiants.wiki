@@ -7,7 +7,7 @@
 `InfoEtudiant(idEtud,adresse,cp,ville,fixe,mobile,mail)`
 `idEtud clef primaire / clef étrangère`
 
-`PoursuiteEtudes(idEtud,formation,annee,discipline)`
+`PoursuiteEtudes(idEtud,formation,anneeFormation,discipline)`
 `idEtud clef primaire / clef étrangère`
 
 `ParcoursPro(idEtud,occupEmploi,emploi,typeContrat,entreprise,adresse,secteurActivite)`
