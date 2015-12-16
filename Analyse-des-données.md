@@ -13,5 +13,5 @@
 `ParcoursPro(idEtud,occupEmploi,emploi,typeContrat,entreprise,adresse,secteurActivite)`
 `idEtud clef primaire / clef étrangère`
 
-`Comptes(idEtud, login, password, statut)`
+`Compte(idEtud, login, password, statut)`
 `idEtud clef primaire / clef étrangère`
