@@ -1,4 +1,4 @@
-`Etudiant(id,nom,prenom,dateNaissance,listeDiffusion,demandeEmail)`
+`Etudiant(id,nom,prenom,dateNaissance,listeDiffusion,demandeEmail,email)`
 `id clef primaire`
 
 `Passage(idEtud,anneeEntre,anneeSortie,cursus)`
